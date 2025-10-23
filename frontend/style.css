@@ -1,0 +1,92 @@
+/* Fondo general */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #202020;
+  margin: 0;
+}
+
+/* Contenedor principal */
+.calculadora {
+  width: 340px;
+  background-color: #2d2d2d;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Pantalla */
+#pantalla {
+  width: 100%;
+  height: 70px;
+  background-color: #3b3b3b;
+  color: #fff;
+  font-size: 2em;
+  border: none;
+  border-radius: 10px;
+  text-align: right;
+  padding: 10px;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+/* Botonera */
+.botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Botones base */
+button {
+  height: 60px;
+  font-size: 1.3em;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  background-color: #4b4b4b;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Efecto al pasar el mouse */
+button:hover {
+  background-color: #5d5d5d;
+}
+
+/* Efecto al presionar */
+button:active {
+  background-color: #1e90ff;
+  transform: scale(0.97);
+}
+
+/* Botones de operadores */
+button:nth-child(4n),
+button:nth-child(3),
+button:nth-child(7),
+button:nth-child(11),
+button:nth-child(15),
+button:nth-child(19),
+button:nth-child(20) {
+  background-color: #1e90ff;
+  color: white;
+  font-weight: bold;
+}
+
+/* Botón igual (=) */
+button:nth-child(15) {
+  background-color: #1078f7;
+}
+
+/* Botón C (limpiar) */
+button:last-child {
+  background-color: #d9534f;
+}
+
+button:last-child:hover {
+  background-color: #c9302c;
+}
